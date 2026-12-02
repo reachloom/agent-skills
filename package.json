@@ -1,0 +1,12 @@
+{
+  "name": "reachloom-agent-skills",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Agent skills for working with Reachloom through MCP",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "validate": "node scripts/validate.mjs"
+  },
+  "engines": { "node": ">=20" }
+}

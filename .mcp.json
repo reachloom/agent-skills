@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "reachloom": {
+      "type": "http",
+      "url": "https://my.reachloom.app/mcp"
+    }
+  }
+}

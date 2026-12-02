@@ -1,0 +1,31 @@
+name: Skill problem or idea
+description: An agent did something wrong with a skill, or a skill is missing something
+body:
+  - type: dropdown
+    id: skill
+    attributes:
+      label: Which skill?
+      options:
+        - reachloom-workspace
+        - reachloom-campaign
+        - reachloom-replies
+        - Something else
+    validations:
+      required: true
+  - type: dropdown
+    id: agent
+    attributes:
+      label: Which agent?
+      options:
+        - Claude Code
+        - Claude app or claude.ai
+        - Codex
+        - Cursor
+        - Other
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+      description: Do not paste API keys, workspace data or email addresses.
+    validations:
+      required: true
