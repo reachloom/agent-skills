@@ -1,15 +1,25 @@
 {
   "name": "reachloom",
-  "owner": { "name": "Reachloom", "url": "https://reachloom.app" },
-  "metadata": { "description": "Skills for working with Reachloom through MCP." },
+  "owner": {
+    "name": "Reachloom",
+    "url": "https://reachloom.app"
+  },
+  "metadata": {
+    "description": "Skills for working with Reachloom through MCP."
+  },
   "plugins": [
     {
       "name": "reachloom",
       "source": "./",
       "description": "Fill in a Reachloom workspace and campaign brief the right way, review drafts and answer replies. Connects the Reachloom MCP server.",
-      "version": "0.0.0",
+      "version": "0.1.0",
       "category": "marketing",
-      "keywords": ["reachloom", "mcp", "outreach", "backlinks"]
+      "keywords": [
+        "reachloom",
+        "mcp",
+        "outreach",
+        "backlinks"
+      ]
     }
   ]
 }
