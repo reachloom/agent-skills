@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.0](https://github.com/reachloom/agent-skills/compare/v0.1.0...v0.2.0) (2026-12-02)
+
+
+### Features
+
+* check the workspace is the right product before writing ([dd7b61a](https://github.com/reachloom/agent-skills/commit/dd7b61a52e0ef4e5049720cc550477d3b0cbd5b9))
+
 ## 0.1.0 (2026-12-02)
 
 
