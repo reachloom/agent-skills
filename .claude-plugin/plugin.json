@@ -1,6 +1,6 @@
 {
   "name": "reachloom",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Skills that teach your AI agent to fill in a Reachloom workspace, write a good campaign brief, review drafts and answer replies. Also connects the Reachloom MCP server.",
   "author": {
     "name": "Reachloom",
