@@ -72,6 +72,8 @@ Include:
 - **Kinds of people or companies** that do not fit: large enterprises, agencies, competitors' users.
 - **Topics** that look close but are not (for example "Android-only" for an iOS product).
 
+Kinds of sites are about the email search. The campaign's Reddit search (Social) ignores them and keeps the rest.
+
 This is guidance, not a hard block. For an address or a domain that must never be written to, use `add_do_not_contact`. Only the person can lift that.
 
 ## Checklist before you save

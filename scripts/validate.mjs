@@ -74,7 +74,7 @@ for (const name of names) {
         else if (fields[key].length > limits[key]) fail(file, `${key} is ${fields[key].length} characters, the limit is ${limits[key]}`);
       }
       if (kind === 'brief' && fields.name && fields.name.length > 60) fail(file, 'campaign name is over 60 characters');
-      if (kind === 'brief' && !['docs', 'list', 'call', 'custom'].includes(fields.kind)) fail(file, `unknown kind "${fields.kind}"`);
+      if (kind === 'brief' && !['docs', 'list', 'guest', 'review', 'podcast', 'partner', 'opensource', 'call', 'custom'].includes(fields.kind)) fail(file, `unknown kind "${fields.kind}"`);
     }
   }
 }
