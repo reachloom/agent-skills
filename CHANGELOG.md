@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.3.0](https://github.com/reachloom/agent-skills/compare/v0.2.0...v0.3.0) (2026-12-05)
+
+
+### Features
+
+* new kinds of campaign and a note about Reddit (Social) ([90f3cad](https://github.com/reachloom/agent-skills/commit/90f3cad22c1ff342547a74514cf090e79314c454))
+
+
+### Bug Fixes
+
+* Social covers all sites, not only Reddit ([3c23904](https://github.com/reachloom/agent-skills/commit/3c2390484e43bb2ec7e584e1ba24b11a14d38a31))
+
 ## [0.2.0](https://github.com/reachloom/agent-skills/compare/v0.1.0...v0.2.0) (2026-12-02)
 
 
