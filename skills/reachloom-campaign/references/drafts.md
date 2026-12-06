@@ -22,7 +22,7 @@ Read the drafts with `list_emails` (the 40 most recent). Look at each first emai
 
 ## The app's own draft check
 
-The app refuses a first email that has: a subject longer than 150 characters or on more than one line, a body outside 40 to 4000 characters, a placeholder that was not filled in, words that say AI or an automated tool wrote it, or a link to any site other than the workspace's own site, its booking link, or the page's own domain. `edit_draft` and `draft_reply` go through the same check.
+The app refuses a first email that has: a subject longer than 150 characters or on more than one line, a body outside 40 to 4000 characters, a placeholder that was not filled in, or a link to any site other than the workspace's own site, its booking link, or the page's own domain. `edit_draft` and `draft_reply` go through the same check.
 
 ## If a draft is weak
 

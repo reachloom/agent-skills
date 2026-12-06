@@ -33,7 +33,7 @@ Hi <first name>,
 
 ## What the app refuses
 
-`draft_reply` is checked like every outgoing email. It refuses text that: is longer than 4000 characters, has a placeholder that was not filled in, says AI or an automated tool wrote it, or links to a site other than the workspace's site, the booking link or the page's own domain.
+`draft_reply` is checked like every outgoing email. It refuses text that: is longer than 4000 characters, has a placeholder that was not filled in, or links to a site other than the workspace's site, the booking link or the page's own domain.
 
 It also refuses when the conversation is won or archived, has no campaign, or already has an answer that the person wrote or approved. If an older draft of yours is waiting, a new one replaces it.
 
