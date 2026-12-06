@@ -4,7 +4,7 @@
     "get_status", "update_workspace", "list_campaigns", "create_campaign", "list_content", "add_content_source", "add_content_page", "find_content_sources", "check_content_source", "update_content_source",
     "list_ideas", "create_idea", "suggest_ideas", "update_idea", "improve_idea", "create_campaign_from_idea",
     "get_results", "get_search_report", "get_campaign_activity", "search_workspace", "update_brief",
-    "list_pages", "add_pages", "update_page_contact", "find_leads", "get_task", "write_emails", "list_emails", "edit_draft", "take_back_email",
+    "list_pages", "add_pages", "update_page_contact", "find_leads", "get_task", "write_emails", "list_emails", "edit_draft", "approve_emails", "take_back_email",
     "check_inbox", "list_conversations", "read_conversation", "draft_reply",
     "list_prospects", "list_contacts", "list_replies", "list_placements", "list_pull_requests",
     "add_do_not_contact", "pause_campaign", "set_contact_timezone",

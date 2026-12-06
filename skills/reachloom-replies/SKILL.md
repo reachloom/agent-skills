@@ -13,7 +13,7 @@ People answer first emails. Some say yes, some ask a question, some say no or as
 <!-- limits:start -->
 ## What you cannot do
 
-You work through the Reachloom MCP in one workspace. You cannot send or approve email, switch a campaign on, mark a win, set a contact email, lift a do-not-contact entry, or change the sender, website, booking link, members or billing. The person does these in the app. Say so when a task needs one.
+You work through the Reachloom MCP in one workspace. You cannot send email or approve replies, switch a campaign on, mark a win, set a contact email, lift a do-not-contact entry, or change the sender, website, booking link, members or billing. The person does these in the app. Say so when a task needs one.
 
 A campaign that is on and sends without review is locked. The tools refuse to change the profile or that campaign while it runs (`canBeChangedHere: false` in `list_campaigns`). Do not look for a way around it. Ask the person to pause it or switch on "Review before sending".
 
