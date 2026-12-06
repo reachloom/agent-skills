@@ -1,5 +1,20 @@
 # Changelog
 
+## [0.3.0](https://github.com/reachloom/agent-skills/compare/v0.2.0...v0.3.0) (2026-12-06)
+
+
+### Features
+
+* approve_emails in the tool list and skill notes ([4f80e36](https://github.com/reachloom/agent-skills/commit/4f80e369f801df590918c1174f83463f52904390))
+* list_pull_requests is one of the read tools ([079d009](https://github.com/reachloom/agent-skills/commit/079d0094c543c9bed8be57b15f1452581b0f2496))
+* new kinds of campaign and a note about Reddit (Social) ([90f3cad](https://github.com/reachloom/agent-skills/commit/90f3cad22c1ff342547a74514cf090e79314c454))
+* pull request tools in the tool list ([a66a62a](https://github.com/reachloom/agent-skills/commit/a66a62a495f88106b8cbf7458b90af27ba0ee957))
+
+
+### Bug Fixes
+
+* Social covers all sites, not only Reddit ([3c23904](https://github.com/reachloom/agent-skills/commit/3c2390484e43bb2ec7e584e1ba24b11a14d38a31))
+
 ## [0.2.0](https://github.com/reachloom/agent-skills/compare/v0.1.0...v0.2.0) (2026-12-02)
 
 
