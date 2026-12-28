@@ -85,4 +85,4 @@ This is guidance, not a hard block. For an address or a domain that must never b
 - [ ] `exclusions` has the competitors you know of, and at least one kind of site to skip.
 - [ ] Each part is within its limit (300, 500, 500, 500).
 - [ ] Nothing contradicts the workspace profile.
-- [ ] No part tells the writer how to write ("be friendly", "keep it short"). Style instructions belong in the campaign's Automation settings, which the person edits in the app.
+- [ ] No part tells the writer how to write ("be friendly", "keep it short"). Style instructions belong in the campaign's Automation settings, which you change with `update_campaign_settings` only when the person asks.

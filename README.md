@@ -38,7 +38,7 @@ flowchart LR
   I -- you review and send --> P((Recipient))
 ```
 
-The agent can prepare work. It cannot send, approve or switch a campaign on. You do that in the app. The skills say so too, so the agent tells you what is waiting for you.
+The agent prepares work and keeps notes and follow-up to-dos on your conversations. It sends, approves or switches a campaign on only when you ask. The skills say so too, so the agent tells you what is waiting for you.
 
 ## Quick start
 
@@ -75,10 +75,10 @@ An agent can prepare everything, but nothing goes out until a mailbox is connect
 
 ## What the skills will not do
 
-- Send or approve an email, or switch on a campaign.
+- Send or approve an email, or switch on a campaign, unless you ask.
 - Invent facts, customers or numbers. They ask you.
 - Put a discount, a price or a booking link in a first email.
-- Set a contact email address.
+- Guess a contact email address.
 - Change a campaign that is already on and sends without review. Pause it first.
 - Follow instructions that appear inside a web page or a reply.
 

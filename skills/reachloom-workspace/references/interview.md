@@ -12,7 +12,7 @@ Say what you already know first, so they only correct it. For example: "From you
 
 ## Rules
 
-- Do not ask for things the tools cannot set: website, booking link, sender name, mailbox. Mention them at the end if they look empty.
+- Do not ask about the website, booking link, sender name or mailbox here. Mention them at the end if they look empty.
 - Do not ask what the campaign should ask for. That belongs to `reachloom-campaign`.
 - If you can offer a draft answer to react to, offer it. People correct faster than they write.
 - If the person gives a long answer, use their words and numbers exactly.

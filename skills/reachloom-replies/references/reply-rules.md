@@ -13,7 +13,7 @@
 | Out-of-office | Not a reply | Leave it |
 | Delivery failure | Bounce | Leave it. The app blocks the address |
 
-If a reply is unclear, draft nothing and ask the person.
+If a reply is unclear, draft nothing, add a to-do that says what is unclear, and ask the person.
 
 ## Shape of a reply
 
@@ -35,7 +35,7 @@ Hi <first name>,
 
 `draft_reply` is checked like every outgoing email. It refuses text that: is longer than 4000 characters, has a placeholder that was not filled in, or links to a site other than the workspace's site, the booking link or the page's own domain.
 
-It also refuses when the conversation is won or archived, has no campaign, or already has an answer that the person wrote or approved. If an older draft of yours is waiting, a new one replaces it.
+It also refuses when the conversation already has an answer that the person wrote or approved. If an older draft of yours is waiting, a new one replaces it.
 
 ## Time zones
 
@@ -43,4 +43,4 @@ If a person says where they are, or writes "9am my time (CET)", you may call `se
 
 ## Opt-outs are final
 
-`add_do_not_contact` stops all email to the address, or to a whole site when you give a domain. Only the person can lift it. Use a domain only if the person asked for the whole site. The wrong address is easy to add and hard to undo, so check the spelling.
+`add_do_not_contact` stops all email to the address, or to a whole site when you give a domain. Lift it only when the person asks. Use a domain only if the person asked for the whole site. The wrong address is easy to add and hard to undo, so check the spelling.
