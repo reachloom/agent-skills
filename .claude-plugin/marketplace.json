@@ -12,7 +12,7 @@
       "name": "reachloom",
       "source": "./",
       "description": "Fill in a Reachloom workspace and campaign brief the right way, review drafts and answer replies. Connects the Reachloom MCP server.",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "category": "marketing",
       "keywords": [
         "reachloom",
